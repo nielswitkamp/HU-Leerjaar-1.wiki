@@ -1,34 +1,9 @@
-Oefenopdrachten les 1
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+# les 1
 
 Naam: Niels Witkamp
 Datum: 4-9-2017
 Versie: 1.0
-Practice Exercise 1_1 (expressions) 
+## Practice Exercise 1_1 (expressions) 
 Noteer van elke expressie wat de uitkomst en het type is! 
 	Uitkomst	Type
 5	5	Integer
@@ -43,7 +18,7 @@ Noteer van elke expressie wat de uitkomst en het type is!
 5 // 2	2	Int
 [5, 2, 1]	[5, 2, 1]	List
 5 in [1, 4, 6]	False	Bool
-Practice Exercise 1_2 (strings)
+## Practice Exercise 1_2 (strings)
 Schrijf en evalueer Python expressies die de volgende vragen beantwoorden: 
 a.	Hoeveel letters zijn er in 'Supercalifragilisticexpialidocious'? 
 t = 'Supercalifragilisticexpialidocious'
@@ -54,12 +29,14 @@ b = 'Supercalifragilisticexpialidocious'
 'ice' in b
 True
 c.	Is het woord 'Antidisestablishmentarianism' langer dan 'Honorificabilitudinitatibus'? 
-a = 'Antidisestablishmentarianism'
-b = 'Honorificabilitudinitatibus'
-len(a)
-28
-len(b)
-27
+
+    a = 'Antidisestablishmentarianism'
+    b = 'Honorificabilitudinitatibus'
+    len(a)
+    28
+    len(b)
+    27
+
 d.	Welke componist komt in alfabetische volgorde het eerst: 'Berlioz', 'Borodin', 'Brian', 'Bartok', 'Bellini', 'Buxtehude', 'Bernstein'? Welke het laatst?
 
  
